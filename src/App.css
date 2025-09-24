@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f7fb;
+  color: #111;
+}
+.app {
+  min-height: 100vh;
+}
+.container {
+  padding: 20px;
+}
+.muted {
+  color: #777;
+}
+button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button.primary {
+  background: #2563eb;
+  color: white;
+}
+button.danger {
+  background: #dc2626;
+  color: white;
+}

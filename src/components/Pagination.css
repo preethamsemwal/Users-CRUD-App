@@ -1,0 +1,14 @@
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+.pagination button {
+  background: #2563eb;
+  color: white;
+}
+.pagination select {
+  padding: 4px 8px;
+}

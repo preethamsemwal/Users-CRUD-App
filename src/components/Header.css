@@ -1,0 +1,22 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: linear-gradient(90deg, #2563eb, #9333ea);
+  color: white;
+}
+.controls {
+  display: flex;
+  gap: 10px;
+}
+.controls input {
+  padding: 6px;
+  border-radius: 6px;
+  border: none;
+}
+.controls button {
+  background: white;
+  color: #2563eb;
+  font-weight: bold;
+}
